@@ -78,7 +78,6 @@ After Android was restored, **[Bansify Computer](https://github.com/Bansify/comp
 
 ![Bansify Computer desktop](images/android/bansify-desktop.webp)
 
-![Bansify desktop/taskbar detail](images/android/bansify-taskbar-detail.webp)
 
 ### 5. Building an external cooling solution
 
